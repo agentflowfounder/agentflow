@@ -44,8 +44,16 @@ export const Route = createFileRoute("/about")({
 
 const timeline = [
   { year: "1939", title: "Born in Muskogee", text: "Jerry Pippin was born November 25, 1939, in Muskogee, Oklahoma." },
-  { year: "1999", title: "Begins internet radio", text: "In November 1999 Jerry began his internet adventures, building on-demand, 24/7 internet radio programming at jerrypippin.com." },
+  { year: "1950s", title: "A groupie turned announcer", text: "As a junior high student he hung around Muskogee's radio stations KBIX and KMUS. After a couple of years they gave him a job, and he became one of the youngest announcers in KBIX history while attending Northeastern State University in Tahlequah." },
+  { year: "1961", title: "US Army", text: "He joined the Army and was stationed in the San Francisco Bay area, where he first saw stand-up comedy and found a second love besides radio." },
+  { year: "1967", title: "Radio owner, then Hollywood", text: "Back in Muskogee he became part-owner and manager of KMMM-FM. He preferred performing to the business side, sold the station and returned to California to pursue acting and comedy." },
+  { year: "1980s", title: "Stand-up comedy", text: "As half of the comedy team Pippin and Sessions he played comedy clubs across the country and went on to own clubs in Tulsa, Little Rock, Lincoln and Arlington. He also syndicated The Comedy Minute and The Comedy Radio Network." },
+  { year: "1987", title: "Las Vegas", text: "A KVEG offer brought him back to broadcasting as an interview show host. His syndicated show reached listeners nationwide, and his own network grew to a claimed 189 affiliates." },
+  { year: "1998", title: "Home to Oklahoma", text: "He returned to Oklahoma with air shifts at the oldies station KOMA in Oklahoma City and at KOOL-FM in Tulsa." },
+  { year: "1999", title: "Begins internet radio", text: "On Halloween 1999 he returned to KBIX in Muskogee, which was streaming over the internet, with a variety format of news and talk, oldies and personality radio. His on-demand, 24/7 internet radio at jerrypippin.com followed." },
+  { year: "2000-01", title: "UFOs, the paranormal and Elvis", text: "In 2000 he added UFO, paranormal and Elvis programming. In 2001 the show was voted Best Specialty Radio Program by the Oklahoma Broadcasters Association." },
   { year: "2003", title: "Trail Blazer Award", text: "Jerry received the Trail Blazer Award at the Fourth Annual Bare Bones International Independent Film Festival for promoting Arts and Entertainment." },
+  { year: "2008", title: "A renewed pledge", text: "He renewed his promise to offer objective, entertaining radio mixed with multimedia presentations. One of his heroes was Edward R. Murrow." },
   { year: "2015", title: "The archive stays open", text: "Jerry passed away March 2, 2015. Jane Swartley and Roberta Scott keep the archive open so listeners can still hear his shows.", current: true },
 ];
 
@@ -85,6 +93,10 @@ function AboutPage() {
             </li>
           ))}
         </ol>
+        <blockquote className="mt-12 border-l-4 border-gold pl-6 text-xl italic">
+          "Why do I continue when most people have retired? It's this situation that I have, I have developed a voice of independence from big media restrictions yet our audience has reached big media proportions."
+          <footer className="mt-2 text-base not-italic text-muted-foreground">Jerry Pippin</footer>
+        </blockquote>
       </section>
 
       <section aria-labelledby="recognition" className="mx-auto max-w-6xl px-4 pb-16">
