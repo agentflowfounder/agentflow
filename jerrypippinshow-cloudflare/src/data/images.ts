@@ -2,7 +2,13 @@ import { siteImages } from "./site-images";
 
 // Maps an image id to a real URL, which replaces its placeholder. Filled in by `npm run images:optimize`;
 // add other ids by hand (for example Jerry's portraits) with an entry such as "IMG-HOME-01": "/site/jerry.jpg".
-export const images: Record<string, string> = { ...siteImages };
+export const images: Record<string, string> = {
+  ...siteImages,
+  // Jerry's real photos, built by `npm run images:portraits`. About reuses the home portrait.
+  "IMG-HOME-01": "/site/IMG-HOME-01.webp",
+  "IMG-ABOUT-01": "/site/IMG-HOME-01.webp",
+  "IMG-HIGH-00": "/site/IMG-HIGH-00.webp",
+};
 
 export interface ImageSpec {
   width: number;

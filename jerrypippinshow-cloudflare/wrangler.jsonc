@@ -9,7 +9,7 @@
     {
       "binding": "DB",
       "database_name": "jerrypippin-db",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "77ce3893-bd30-4bde-9e10-cb7264796dac",
       "migrations_dir": "db/migrations"
     }
   ],

@@ -33,18 +33,20 @@ npm run images:fetch        # downloads the 26 fal.ai test images into images-sr
 npm run images:optimize     # resizes them to WebP in public/site/ and swaps out the placeholders
 ```
 
-Jerry's portraits are not generated. Add his real photo to `public/site/` and register it in
-`src/data/images.ts` for `IMG-HOME-01`, `IMG-ABOUT-01` and `IMG-HIGH-00`.
+Jerry's portraits use his real photos, not AI images. The originals are small, so they look soft.
+Replace `images-src/portraits/jerry-portrait.png` and `jerry-with-sign.png` with larger originals
+and run `npm run images:portraits`.
 
-## Put it online (one time)
+## Put it online
+
+The database `jerrypippin-db` and the bucket `jerrypippin-media` already exist in the Cloudflare
+account, and the database ID is in `wrangler.jsonc`. Log in to the **same** Cloudflare account, then:
 
 ```bash
 npx wrangler login
-npx wrangler d1 create jerrypippin-db        # copy the database_id into wrangler.jsonc
-npx wrangler r2 bucket create jerrypippin-media
-npm run db:migrate:remote
-npm run db:seed:remote
-npm run deploy
+npm run db:migrate:remote     # creates the tables (answer y)
+npm run db:seed:remote        # loads the sample shows
+npm run deploy                # builds and publishes; prints the https://...workers.dev link
 ```
 
 Upload an MP3 so it plays through the site:
