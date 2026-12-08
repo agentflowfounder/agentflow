@@ -1,14 +1,5 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
+# SAMPLE SITE: hidden from search engines until the owner approves launch.
+# To go live: replace this file with "User-agent: *" / "Allow: /" and remove the
+# "robots" meta tag in src/routes/__root.tsx.
 User-agent: *
-Allow: /
+Disallow: /

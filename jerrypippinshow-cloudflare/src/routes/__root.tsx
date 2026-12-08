@@ -82,6 +82,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "The Jerry Pippin Show" },
+      // Sample site: keep it out of search results until the owner approves launch.
+      { name: "robots", content: "noindex, nofollow" },
       { name: "description", content: "Internet radio archive of Jerry Pippin, Muskogee, Oklahoma." },
       { name: "author", content: "Jerry Pippin Productions" },
       { property: "og:title", content: "The Jerry Pippin Show" },

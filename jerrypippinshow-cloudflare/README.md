@@ -58,6 +58,11 @@ npx wrangler r2 object put jerrypippin-media/audio/my-show.mp3 --file ./my-show.
 Then set that show's `audio_url` to `/media/audio/my-show.mp3`. The `/media/*` route supports
 seeking.
 
+## Sample mode (hidden from search engines)
+
+While this is a sample for the owner, `public/robots.txt` disallows all crawlers and `src/routes/__root.tsx`
+has a `noindex` robots tag. Remove both when the owner approves launch.
+
 ## Where things are
 
 - `src/lib/api.ts` - the one place pages get data (server functions, 60-second cache)
