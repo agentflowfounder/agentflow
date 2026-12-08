@@ -83,6 +83,10 @@ function AboutPage() {
 
       <section aria-labelledby="story" className="mx-auto max-w-4xl px-4 py-16">
         <h2 id="story">His story</h2>
+        <figure className="mt-8 max-w-xl">
+          <img src="/site/jerry-studio.webp" width={470} height={272} loading="lazy" alt="Jerry Pippin at the mixing board in his radio studio" className="w-full rounded-xl border border-border" />
+          <figcaption className="mt-2 text-base text-muted-foreground">Jerry in the studio.</figcaption>
+        </figure>
         <ol className="mt-8 border-l-2 border-navy/40 pl-8">
           {timeline.map((t) => (
             <li key={t.year} className="relative pb-10 last:pb-0">
@@ -110,7 +114,10 @@ function AboutPage() {
             <h3 className="text-2xl">Trail Blazer Award, 2003</h3>
             <p className="mt-2 text-lg">Fourth Annual Bare Bones International Independent Film Festival, for promoting Arts and Entertainment.</p>
           </article>
-          <SpecImage id="IMG-ABOUT-03" className="rounded-xl" />
+          <figure>
+            <img src="/site/jerry-festival.webp" width={1600} height={1313} loading="lazy" alt="Jerry Pippin smiling with two friends at a film festival event" className="w-full rounded-xl border border-border" />
+            <figcaption className="mt-2 text-base text-muted-foreground">Jerry with friends at a film festival event.</figcaption>
+          </figure>
         </div>
       </section>
 

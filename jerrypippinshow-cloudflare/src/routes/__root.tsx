@@ -16,6 +16,7 @@ import { SiteFooter } from "../components/site/SiteFooter";
 import { Toaster } from "../components/ui/sonner";
 import { ReadingPreferences } from "../components/columns/ReadingPreferences";
 import { AudioProvider, MiniPlayer } from "../components/site/audio";
+import { LookBar } from "../components/site/LookBar";
 
 function NotFoundComponent() {
   return (
@@ -95,7 +96,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -111,8 +112,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var m={dark:1,silver:1,premium:1};var q=new URLSearchParams(location.search).get('look');var t=m[q]?q:localStorage.getItem('look');if(!m[t])t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();",
+          }}
+        />
         <HeadContent />
       </head>
       <body>
@@ -134,6 +141,7 @@ function RootComponent() {
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-md focus:bg-gold focus:px-4 focus:py-2 focus:text-gold-foreground">
           Skip to content
         </a>
+        <LookBar />
         <SiteHeader />
         <main id="main">
           <Outlet />
