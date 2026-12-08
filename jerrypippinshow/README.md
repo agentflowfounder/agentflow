@@ -1,11 +1,29 @@
-# The Jerry Pippin Show - website redesign
+# Welcome to your Lovable project
 
-Sub-folder of agentflow. The live, Lovable-synced code belongs in its own repo
-(agentflowfounder/jerrypippinshow); this folder holds a mirrored copy plus the
-build assets.
+This project was built with [Lovable](https://lovable.dev).
 
-- Lovable templates: Homepage, Shows, Highlights & Tributes, About Jerry, Pippin Place, Contact
-- Stack: React + Tailwind (Lovable), Cloudflare Workers + D1 + R2 + Workers AI + Vectorize
-- image_manifest.json: 26 quick-test images from fal-ai/flux/schnell, with final sizes
-- scripts/fetch-images.mjs: downloads them into public/site/
-- Do not reuse PaintersMax resources.
+## Build with Lovable
+
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
+
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
