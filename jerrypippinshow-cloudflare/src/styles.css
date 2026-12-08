@@ -266,3 +266,7 @@
   .pippin-article article header { break-after: avoid; }
   .pippin-article article * { color: black !important; background: transparent !important; box-shadow: none !important; }
 }
+
+/* Silver looks: photos go black-and-white to match the template style */
+:root[data-theme="silver"] main img:not([data-keep-color]),
+:root[data-theme="premium"] main img:not([data-keep-color]) { filter: grayscale(1) contrast(1.05); }

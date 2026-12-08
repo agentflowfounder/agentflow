@@ -1,262 +1,236 @@
 [
- {
-  "id": "IMG-HOME-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/DsR3PTZFbqfagctYcDIfw.jpg",
-  "generated": "1024x1024",
-  "finalSize": "600x600",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-03",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/5hIeY3_NL_O5nkbIjjgtd.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-04",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/1Z5DtaF12th_XA6P7G2Uj.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-05",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/yGappHE24N7K05tZPh5_4.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-06",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/f1VMR-Dh8R9w6mC4vDuDH.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-07",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/MJQhMbgJnZ0UqGPxwDANh.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-08",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/B9DPg2pw9t4_MYvG9lMom.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-09",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/aQ0OIHfDg4weyjWwKG8hw.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-10",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/rJCa1KJxoKqEPY2hY1dgM.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-11",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/z3k1r_u5F8JK5HcEaibMa.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HOME-12",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/8kLjYm1uBcUlYlFMeeDYv.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-SHOW-01",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/oQuJbNXksWrHRaVZ-kVWA.jpg",
-  "generated": "1344x576",
-  "finalSize": "1920x600",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-SHOW-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/ZLq18FyJkQ1j4127LcyVf.jpg",
-  "generated": "1024x1024",
-  "finalSize": "600x600",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-01",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/4E4tto2psgzKaCEtHrojz.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/IK_Vkgwy6PcaI-sFLyN9m.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-03",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/GnP1McESBO3tiF4Zb2R9Z.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-04",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/hWnu2eg-pSu9kEdfp2Hbf.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-05",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/xFbLhn9IVFNhlyvBF2VmI.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-HIGH-06",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/5cUZm1_KX2mQr0qi7ZT6u.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-ABOUT-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/ZThh_dGRcwQ0prVrnew-t.jpg",
-  "generated": "1024x576",
-  "finalSize": "1200x675",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-ABOUT-03",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/CM4xKHVzHzVGbrWnALxaI.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-ABOUT-04",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/d0C3eQvSwzq-kbilnCz8k.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-PIP-01",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/eQ-5MrLPVYf7vnUzrpMVn.jpg",
-  "generated": "1344x576",
-  "finalSize": "1920x600",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-PIP-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/6TLDDuUXt_YhSOnQ-97ii.jpg",
-  "generated": "1024x576",
-  "finalSize": "800x450",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-CONT-01",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/L3RsRjfHrYRejycjnTRrv.jpg",
-  "generated": "1344x576",
-  "finalSize": "1920x600",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- },
- {
-  "id": "IMG-CONT-02",
-  "testUrl": "https://v3b.fal.media/files/b/0ab59314/KjorVxBz8_GpPA0xzL8Wu.jpg",
-  "generated": "1152x768",
-  "finalSize": "720x480",
-  "finalFormat": "webp",
-  "model": "fal-ai/flux/schnell",
-  "seed": 1234,
-  "note": "quick test; re-render on flux/dev or flux-pro/v1.1-ultra for final"
- }
+  {
+    "id": "IMG-HOME-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/_D4HpB7IMRcBWp6pZfqrO_Cc4GSAx0.jpg",
+    "generated": "1K",
+    "finalSize": "600x600",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-03",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/aTa2_63gaou-Rv9woLXz7_A2ekA8Ez.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-04",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/7yIoP7ZgdCkU769Ak3IC8_WiSHmtYw.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-05",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/m0NtVBNGPkQLyZ8n4dUDc_2Kmq2505.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-06",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/MtRGsuDt6sAwdtIpyVdgI_BTUn9ObK.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-07",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/q1fR3CUlKj6ecvXmalM7B_lAtWXc2d.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-08",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/T5IdBbg2OSCQEL7wUJGNf_IMLFU6aM.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-09",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/cOaq2uMK6nqyTsqS4Idzi_v2ub70se.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-10",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/NCOxZ-gR2s-FhygG_cuQn_zO41IwSn.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-11",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a78f/sjOdoEdx644qJ6pz6ycto_q4YxrX5j.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HOME-12",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a790/46AyQ7DeoEcghzbiAyW6C_ZCAO7BLi.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-SHOW-01",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a790/wne1iO4WNWnZPa0BlcjA__RgKmqp0i.jpg",
+    "generated": "1K",
+    "finalSize": "1920x600",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-SHOW-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a790/Ne79IyXiwIqfI4iHjMWRL_Obe7TV8w.jpg",
+    "generated": "1K",
+    "finalSize": "600x600",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-01",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/DMv4ZRV7whGv9RIM1PUcx_qwa5Ouei.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/kKCEKsetgs7-YuG3A89ZP_c7fM2T18.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-03",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/9uxitp2Pi9dOb44z09dPM_jTwZsemX.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-04",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/XM6KO9m_ELqdEqRRm6qCZ_hKOhryh7.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-05",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/AqpXZiACjF_tDS5skpIyC_RWqcMsDn.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HIGH-06",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/jXnU-AqISNaKZ9bxzqkRk_2YjWv5GX.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-ABOUT-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/EIMdYKmPW9yRHiDeQk0GH_zrFBKCbu.jpg",
+    "generated": "1K",
+    "finalSize": "1200x675",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-ABOUT-03",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/lncGJF0EBHinCWsriM0MG_qxDKnaii.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-ABOUT-04",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/gBPIayVNac9ArrSAOR0kS_JISyE8Ly.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-PIP-01",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a799/xQznzdFb_jWZLI3gj3mw2_fqW2dfUj.jpg",
+    "generated": "1K",
+    "finalSize": "1920x600",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-PIP-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a79a/ERqoX7o3h0Fj9a2eeAF-W_adjuhOfd.jpg",
+    "generated": "1K",
+    "finalSize": "800x450",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-CONT-01",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a79a/Zqmf-T7etHnUberert607_pZppYaqf.jpg",
+    "generated": "1K",
+    "finalSize": "1920x600",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-CONT-02",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a79a/BGmCr2OGdyy3QAtSqejpe_k1qRrHvF.jpg",
+    "generated": "1K",
+    "finalSize": "720x480",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "unified moody cinematic set; AI backdrop, no people"
+  }
 ]
