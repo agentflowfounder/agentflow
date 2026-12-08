@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Jerry Pippin Show">
+  <rect width="64" height="64" rx="14" fill="#0E2A47"/>
+  <circle cx="22" cy="42" r="5" fill="#E8A33D"/>
+  <path d="M22 28a14 14 0 0 1 14 14" fill="none" stroke="#E8A33D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M22 17a25 25 0 0 1 25 25" fill="none" stroke="#E8A33D" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
