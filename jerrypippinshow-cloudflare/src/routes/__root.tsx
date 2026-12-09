@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { SiteHeader } from "../components/site/SiteHeader";
@@ -129,8 +129,31 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function useScrollReveal() {
+  const router = useRouter();
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }),
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+    );
+    const scan = () => {
+      document.querySelectorAll<HTMLElement>("main section:not([data-noreveal]) > *, main [data-reveal]").forEach((el) => {
+        if (el.classList.contains("reveal") || el.closest("[data-hero]")) return;
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.9) return;
+        el.classList.add("reveal");
+        io.observe(el);
+      });
+    };
+    const t = window.setTimeout(scan, 60);
+    const off = router.subscribe("onResolved", () => window.setTimeout(scan, 60));
+    return () => { window.clearTimeout(t); off(); io.disconnect(); };
+  }, [router]);
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useScrollReveal();
 
   return (
     <QueryClientProvider client={queryClient}>

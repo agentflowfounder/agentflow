@@ -4,6 +4,7 @@
 // Looks for each source in images-src/<id>.jpg (or, from the older script, public/site/<id>.jpg).
 import { readFile, writeFile, mkdir, rename, access } from "node:fs/promises";
 import sharp from "sharp";
+import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("image_manifest.json", root), "utf8"));
@@ -25,7 +26,7 @@ for (const img of manifest) {
       continue;
     }
   }
-  await sharp(src.pathname).resize(w, h, { fit: "cover", position: "attention" }).webp({ quality: 82 }).toFile(new URL(`public/site/${img.id}.webp`, root).pathname);
+  await sharp(fileURLToPath(src)).resize(w, h, { fit: "cover", position: "attention" }).webp({ quality: 82 }).toFile(fileURLToPath(new URL(`public/site/${img.id}.webp`, root)));
   map[img.id] = `/site/${img.id}.webp`;
   console.log(`ok  ${img.id} -> ${w}x${h} webp`);
 }
