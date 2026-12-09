@@ -232,5 +232,14 @@
     "finalFormat": "webp",
     "model": "google/nano-banana-3",
     "note": "unified moody cinematic set; AI backdrop, no people"
+  },
+  {
+    "id": "IMG-HERO-00",
+    "testUrl": "https://v3b.fal.media/files/b/0ab5a790/wne1iO4WNWnZPa0BlcjA__RgKmqp0i.jpg",
+    "generated": "1K",
+    "finalSize": "1920x900",
+    "finalFormat": "webp",
+    "model": "google/nano-banana-3",
+    "note": "dark vintage radio studio, no people (home hero background)"
   }
 ]

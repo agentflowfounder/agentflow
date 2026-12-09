@@ -126,7 +126,7 @@ function HighlightsPage() {
             November 25, 1939 is Jerry's birthdate. In November of 1999 he had just begun his internet adventures, and on the eve of that birthday he wrote about his plans for the future.
             <footer className="mt-2 text-base text-muted-foreground">- Jane Swartley</footer>
           </blockquote>
-          <Link to="/about" hash="1999" className={`${btn} mt-6 bg-navy text-navy-foreground hover:brightness-110`}>Read the 1999 article</Link>
+          <Link to="/about" className={`${btn} mt-6 bg-navy text-navy-foreground hover:brightness-110`}>Read Jerry's story</Link>
         </div>
       </section>
 

@@ -12,7 +12,7 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
       <Link to="/highlights" className={linkCls} onClick={onNavigate}>Highlights</Link>
       <Link to="/about" className={linkCls} onClick={onNavigate}>About Jerry</Link>
       <Link to="/pippin-place" className={linkCls} onClick={onNavigate}>Pippin Place</Link>
-      <Link to="/contact" className="inline-flex min-h-11 items-center justify-center rounded-md bg-gold px-5 font-semibold text-gold-foreground hover:brightness-95" onClick={onNavigate}>
+      <Link to="/contact" className="inline-flex min-h-11 items-center justify-center rounded-full bg-gold px-5 font-semibold text-gold-foreground hover:brightness-95" onClick={onNavigate}>
         Contact
       </Link>
     </>
@@ -25,9 +25,9 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/" className="flex min-w-0 items-center gap-3 rounded-md">
-          <RadioTower className="size-8 shrink-0 text-primary" aria-hidden />
+          <RadioTower className="size-7 shrink-0 text-gold" aria-hidden />
           <span className="min-w-0">
-            <span className="block font-heading text-xl font-extrabold leading-tight">The Jerry Pippin Show</span>
+            <span className="block font-heading text-xl font-semibold leading-tight">The Jerry Pippin Show</span>
             <span className="block text-sm text-muted-foreground">Adventures in Internet Broadcasting</span>
           </span>
         </Link>

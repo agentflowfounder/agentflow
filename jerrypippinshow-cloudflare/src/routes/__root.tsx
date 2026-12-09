@@ -16,7 +16,6 @@ import { SiteFooter } from "../components/site/SiteFooter";
 import { Toaster } from "../components/ui/sonner";
 import { ReadingPreferences } from "../components/columns/ReadingPreferences";
 import { AudioProvider, MiniPlayer } from "../components/site/audio";
-import { LookBar } from "../components/site/LookBar";
 
 function NotFoundComponent() {
   return (
@@ -117,7 +116,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "(function(){try{var m={dark:1,silver:1,premium:1};var q=new URLSearchParams(location.search).get('look');var t=m[q]?q:localStorage.getItem('look');if(!m[t])t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();",
+              "(function(){try{document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();",
           }}
         />
         <HeadContent />
@@ -141,7 +140,6 @@ function RootComponent() {
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-md focus:bg-gold focus:px-4 focus:py-2 focus:text-gold-foreground">
           Skip to content
         </a>
-        <LookBar />
         <SiteHeader />
         <main id="main">
           <Outlet />

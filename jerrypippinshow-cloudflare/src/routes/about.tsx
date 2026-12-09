@@ -136,14 +136,6 @@ function AboutPage() {
         </div>
       </section>
 
-      <section id="1999" aria-labelledby="article-1999" className="mx-auto max-w-4xl scroll-mt-4 px-4 py-16">
-        <h2 id="article-1999">The 1999 article</h2>
-        <p className="mt-4 text-lg">
-          November 25, 1939 is Jerry's birthdate. In November of 1999 he had just begun his internet adventures and, on the eve of that birthday, wrote about his plans for the future. Some information is dated, but it is kept as he wrote it. - Jane Swartley
-        </p>
-        <div className="mt-6 rounded-xl border-2 border-border bg-card p-8 text-muted-foreground">[Paste the 1999 article text here]</div>
-      </section>
-
       <section aria-labelledby="pippin-place" className="mx-auto max-w-6xl px-4 pb-16">
         <div className="grid overflow-hidden rounded-xl border border-border bg-card md:grid-cols-2">
           <SpecImage id="IMG-ABOUT-04" className="rounded-none border-0" />

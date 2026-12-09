@@ -48,17 +48,25 @@ function Index() {
         </p>
       </section>
 
-      <section className="bg-navy pb-32 text-navy-foreground">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-12 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-          <div className="min-w-0">
-            <p className="font-semibold uppercase tracking-wide text-gold">In memory - Jerry Pippin - 1939-2015</p>
-            <h1 className="mt-3">Sixteen years of radio, still on the air.</h1>
-            <p className="mt-5 text-xl">
-              Every interview, tribute and late-night UFO conversation Jerry recorded from Muskogee, Oklahoma - free to stream, any time.
+      <section aria-label="Welcome" className="relative isolate overflow-hidden bg-background">
+        <div aria-hidden className="absolute inset-0 -z-20 bg-cover bg-center" style={{ backgroundImage: "url(/site/IMG-HERO-00.webp)" }} />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-b from-background/80 via-background/85 to-background" />
+        <div className="mx-auto max-w-6xl px-4 pb-40 pt-20 md:pt-28">
+          <div className="max-w-3xl">
+            <h1 className="text-5xl md:text-7xl">His voice is still on the air.</h1>
+            <p className="mt-6 font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold">A memorial radio archive, 1939 to 2015</p>
+            <p className="mt-4 max-w-2xl text-xl text-foreground">
+              Listen to Jerry Pippin's shows, read his story, and share a memory with the family who keeps his message alive.
             </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              {featured && (
+                <Link to="/shows/$slug" params={{ slug: featured.slug }} className={`${btn} min-h-12 rounded-full bg-gold px-7 text-gold-foreground hover:brightness-95`}>Press play</Link>
+              )}
+              <Link to="/shows" className={`${btn} min-h-12 rounded-full border border-foreground/40 px-7 hover:bg-foreground/10`}>Browse every show</Link>
+            </div>
             <form
               role="search"
-              className="mt-8 flex flex-col gap-2 sm:flex-row"
+              className="mt-10 flex max-w-xl flex-col gap-2 sm:flex-row"
               onSubmit={(e) => {
                 e.preventDefault();
                 void navigate({ to: "/shows", search: { q: q.trim() } });
@@ -70,14 +78,14 @@ function Index() {
                 type="search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder="Search shows, guests or topics - e.g. Cronkite, Roswell, Elvis"
-                className="min-h-14 flex-1 rounded-md border border-input bg-card px-4 text-lg text-foreground placeholder:text-muted-foreground"
+                placeholder="Search shows, guests or topics - e.g. Cronkite, Elvis"
+                className="min-h-12 flex-1 rounded-full border border-input bg-card/80 px-5 text-base text-foreground placeholder:text-muted-foreground"
               />
-              <button type="submit" className={`${btn} min-h-14 bg-gold text-lg text-gold-foreground hover:brightness-95`}>
+              <button type="submit" className={`${btn} min-h-12 rounded-full border border-foreground/40 px-6 hover:bg-foreground/10`}>
                 <Search className="size-5" aria-hidden /> Search
               </button>
             </form>
-            <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-muted-foreground">
               <span>Popular:</span>
               {popular.map((p) => (
                 <Link key={p.collection} to="/shows" search={{ collection: p.collection }} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-gold">
@@ -86,7 +94,6 @@ function Index() {
               ))}
             </p>
           </div>
-          <SpecImage id="IMG-HOME-01" priority className="rounded-xl" />
         </div>
       </section>
 
@@ -151,14 +158,28 @@ function Index() {
         </ul>
       </section>
 
-      <section className="border-y border-border bg-tint">
-        <div className="mx-auto max-w-6xl px-4 py-14">
-          <h2 className="max-w-3xl">Opinions are a dime a dozen - but with Jerry's opinion column, they are free.</h2>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/about" className={`${btn} bg-navy text-navy-foreground hover:brightness-110`}>Read Jerry's full bio</Link>
-            <Link to="/pippin-place" className={`${btn} border border-foreground/30 bg-card hover:bg-background`}>Visit Pippin Place</Link>
+      <section aria-labelledby="story-title" className="border-y border-border bg-tint">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
+          <img src="/site/IMG-HOME-01.webp" alt="Jerry Pippin" width={800} height={1000} loading="lazy" className="h-auto w-full max-w-sm rounded-2xl border border-border object-cover" />
+          <div>
+            <p className="font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold">His story, 1939 to 2015</p>
+            <h2 id="story-title" className="mt-3">A Muskogee broadcaster who took his voice online.</h2>
+            <p className="mt-4 text-lg text-muted-foreground">
+              Jerry started at KBIX as a junior high student, played comedy clubs across the country, and in 1999 began one of the early on-demand internet radio archives. Jane Swartley and Roberta Scott keep it open so listeners can still hear his shows.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link to="/about" className={`${btn} rounded-full bg-gold text-gold-foreground hover:brightness-95`}>Read Jerry's full bio</Link>
+              <Link to="/pippin-place" className={`${btn} rounded-full border border-foreground/40 hover:bg-foreground/10`}>Visit Pippin Place</Link>
+            </div>
           </div>
         </div>
+      </section>
+
+      <section aria-labelledby="memory-title" className="mx-auto max-w-6xl px-4 py-20 text-center">
+        <p className="font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold">Share a memory</p>
+        <h2 id="memory-title" className="mx-auto mt-3 max-w-3xl">Everyone who heard him has a story.</h2>
+        <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">Leave a few stars, write a note or add a photo. The family reads every memory first, and nothing appears until they approve it.</p>
+        <Link to="/highlights" hash="memories" className={`${btn} mt-8 min-h-12 rounded-full bg-gold px-7 text-gold-foreground hover:brightness-95`}>Share a memory</Link>
       </section>
 
       <section id="contact" aria-labelledby="contact-title" className="mx-auto grid max-w-6xl gap-6 px-4 py-14 md:grid-cols-3">
