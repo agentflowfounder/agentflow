@@ -3,6 +3,7 @@ import { getRelatedShows, getShow } from "@/lib/api";
 import { SpecImage } from "@/components/site/SpecImage";
 import { ShowPlayerPanel } from "@/components/shows/ShowPlayerPanel";
 import { Transcript } from "@/components/shows/Transcript";
+import { LikeButton } from "@/components/shows/LikeButton";
 import { ReportDialog } from "@/components/shows/ReportDialog";
 import { collectionName, formatAirDate, formatDuration, isoDuration, orTbd } from "@/lib/show-format";
 
@@ -90,6 +91,7 @@ function ShowPage() {
             </p>
           </header>
           <ShowPlayerPanel show={show} />
+          <LikeButton slug={show.slug} />
           <section aria-labelledby="about-show">
             <h2 id="about-show" className="text-3xl">About this show</h2>
             <p className="mt-3 text-lg">{show.description}</p>

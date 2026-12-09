@@ -23,7 +23,7 @@
     "typecheck": "wrangler types && tsc --noEmit",
     "images:portraits": "node scripts/make-portraits.mjs",
     "audio:fetch": "node scripts/fetch-audio.mjs",
-    "go": "npm run audio:fetch && npm run images:fetch && npm run images:optimize && npm run deploy"
+    "go": "npm run audio:fetch && npm run images:fetch && npm run images:optimize && npm run db:migrate:remote && npm run deploy"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
