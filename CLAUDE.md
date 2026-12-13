@@ -27,7 +27,9 @@ Marks: **Verified** = checked in this repo on 2026-12-13. **Inferred** = from pr
 - No claims like "best", "#1", "guaranteed", "licensed". No fake reviews. Facts come from Leo only.
 - AI images are labeled "Sample photo" and swapped for the client's real photos before launch.
 - Privacy: no home address, no past-customer info, no Google Places content stored.
-- Agent Flow templates and agreements say "not legal advice". Never write PaintersMax legal text.
+- Legal pages and agreements (Agent Flow and PaintersMax) are plain statements of how we operate, written from
+  approved facts and decisions (D29, Leo). No "not reviewed by an attorney" lines; attorney review is optional, later.
+  Templates a client hands to their own customers say "not legal advice".
 - Sample and demo sites are noindex until the client approves launch.
 - One host (Cloudflare), one email sender (Resend). No new platform without a numbered decision in DECISIONS.md.
   agentflowllc.com is coded and hosted on Cloudflare, not Framer and not Lovable (D11).
