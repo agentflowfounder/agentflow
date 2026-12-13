@@ -1,0 +1,5 @@
+# Never commit settings files with keys
+.env
+.env.*
+!.env.example
+.dev.vars
