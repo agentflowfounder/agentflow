@@ -43,8 +43,8 @@ Marks: **Verified** = checked in this repo on 2026-12-13. **Inferred** = from pr
 
 Notes on the map:
 - The Jerry Pippin pitch is in the STATUS.md parking lot. Don't work on it during a sprint unless Leo moves it in.
-- `jerrypippinshow/.env` is committed. It holds Supabase project id, URL and publishable key names (Verified).
-  Publishable keys are meant to be public, but it should still leave the repo in a later cleanup PR.
+- `jerrypippinshow/.env` was removed on 2026-12-13 and `.env` files are now ignored (root `.gitignore`).
+  It held only Supabase publishable values (no secret keys), but it still sits in old git history (commit aff04cd).
 
 ## Planned moves (do NOT do these without their own approved item)
 - Old Lovable code moves to `/legacy` (approved architecture). Today the only Lovable code here is
