@@ -36,22 +36,20 @@ Marks: **Verified** = checked in this repo on 2026-12-13. **Inferred** = from pr
 - Payments go through PaintersMax Stripe. Agent Flow add-ons use Stripe payment links until the Agency view exists.
   This repo never takes card details itself.
 
-## Repo map (Verified 2026-12-13, main at 97a80ed)
+## Repo map (Verified 2026-12-13)
 | Path | What it is |
 | --- | --- |
 | `agentflowllc-preview/index.html` | One-page design preview for agentflowllc.com (3 theme switcher). Not live yet. |
-| `jerrypippinshow-cloudflare/` | Jerry Pippin Show memorial site: React + TanStack Start on a Cloudflare Worker, D1 `jerrypippin-db`, R2 `jerrypippin-media`. `npm ci`, `npm test`, `npm run typecheck`. Uses no PaintersMax resources. |
-| `jerrypippinshow/` | The original Lovable source of the same site (Supabase). Kept for reference only. |
+| `.gitignore` | Keeps `.env` and other key files out of the repo. |
 
-Notes on the map:
-- The Jerry Pippin pitch is in the STATUS.md parking lot. Don't work on it during a sprint unless Leo moves it in.
-- `jerrypippinshow/.env` was removed on 2026-12-13 and `.env` files are now ignored (root `.gitignore`).
-  It held only Supabase publishable values (no secret keys), but it still sits in old git history (commit aff04cd).
+Notes:
+- This repo is public on GitHub. Never commit anything sensitive.
+- The Jerry Pippin Show is Leo's separate project and lives only on his computer. It was removed from this repo
+  on 2026-12-13 (still in old git history). Don't add it back.
 
 ## Planned moves (do NOT do these without their own approved item)
-- Old Lovable code moves to `/legacy` (approved architecture). Today the only Lovable code here is
-  `jerrypippinshow/` (Verified). The Lovable code for agentflowllc.com is not in this repo; per notes it sits in
-  `AgentFlowLLC/agentflow` (Inferred).
+- Old Lovable code moves to `/legacy` (approved architecture). The Lovable code for agentflowllc.com is not in
+  this repo; per notes it sits in `AgentFlowLLC/agentflow` (Inferred).
 - agentflowllc.com simple v1 (one page + pricing + quote form) is a Sprint 3 item (D18).
 - Both repos move to the AgentFlowLLC GitHub org after Sprint 2 (D17); Cloudflare builds must be reconnected then.
 

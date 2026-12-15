@@ -1,5 +1,0 @@
-# SAMPLE SITE: hidden from search engines until the owner approves launch.
-# To go live: replace this file with "User-agent: *" / "Allow: /" and remove the
-# "robots" meta tag in src/routes/__root.tsx.
-User-agent: *
-Disallow: /
